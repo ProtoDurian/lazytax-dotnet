@@ -10,3 +10,7 @@ indent_size = 2
 
 [*.{cs,csproj,props,targets,proj}]
 indent_size = 2
+
+# EF Core migrations: generated, so style analyzers skip them.
+[contexts/*/src/data/migrations/**.cs]
+generated_code = true
